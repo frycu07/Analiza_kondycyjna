@@ -1,0 +1,16 @@
+# Dane treningowe (nie wchodzą do repo)
+mikrocykl*.csv
+forcedecks*.csv
+*.numbers
+plany.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# macOS
+.DS_Store
