@@ -161,9 +161,9 @@ def fmt(short, val):
 
 
 def pct_color(pct):
-    if pct >= 90:
+    if 90 <= pct <= 110:
         return "#2ecc71"
-    elif pct >= 70:
+    elif (80 <= pct < 90) or (110 < pct <= 120):
         return "#f39c12"
     return "#e74c3c"
 
