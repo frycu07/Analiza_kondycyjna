@@ -163,9 +163,9 @@ def fmt(short, val):
 def pct_color(pct):
     if 90 <= pct <= 110:
         return "#2ecc71"
-    elif (80 <= pct < 90) or (110 < pct <= 120):
-        return "#f39c12"
-    return "#e74c3c"
+    elif pct > 110:
+        return "#e74c3c"
+    return "#f39c12"
 
 
 def aggregate_team(df):
