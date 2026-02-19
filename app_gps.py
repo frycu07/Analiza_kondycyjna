@@ -124,11 +124,11 @@ SESSION_COLS = [
 # ─── Helpers ─────────────────────────────────────────────────────────────────
 def read_df(src, name):
     if isinstance(src, (str, os.PathLike)):
-        return pd.read_excel(src) if str(name).endswith((".xlsx", ".xls")) else pd.read_csv(src)
+        return pd.read_excel(src) if str(name).endswith((".xlsx", ".xls")) else pd.read_csv(src, sep=None, engine="python")
     return (
         pd.read_excel(io.BytesIO(src))
         if str(name).endswith((".xlsx", ".xls"))
-        else pd.read_csv(io.StringIO(src.decode("utf-8")))
+        else pd.read_csv(io.StringIO(src.decode("utf-8-sig")), sep=None, engine="python")
     )
 
 
